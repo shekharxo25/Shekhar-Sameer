@@ -1,0 +1,8 @@
+{
+  "name": "JoyFit - AI Personal Trainer",
+  "description": "A minimal, joyful fitness app powered by Gemini. Features personalized plans, live voice coaching, and interactive workout tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
